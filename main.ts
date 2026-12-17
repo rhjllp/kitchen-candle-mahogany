@@ -9,11 +9,11 @@
 import { writeFileSync, readFileSync, mkdirSync } from "node:fs";
 
 const lines = [
-  "Mahogany Teakwood, inspired-by kitchen candle (my own blend from the public notes, not the proprietary formula). Makes one ~209 g candle in a heatproof jar.",
+  "Mahogany Teakwood, inspired-by kitchen candle (my own blend from the public notes, not the proprietary formula). One ~209 g jar candle.",
   "Weigh: 190 g soy-coconut wax. Fragrance 19 g total (10% load): 8 g rich mahogany accord, 6 g black teakwood accord, 3 g dark oak accord, 2 g frosted lavender accord. Wick: one tabbed CD-14 cotton wick, about 3 g.",
-  "1) Stick the wick dead-centre in the dry jar and hold it straight with a wick bar. 2) Melt the wax in a bain-marie to 75 C, never over direct heat. 3) Off the heat, cool to 65 C, add all 19 g fragrance and stir slowly for 2 minutes so it binds instead of pooling. 4) Pour in one slow stream at about 60 C, tap the jar gently to release bubbles, and leave it undisturbed.",
-  "Cool 24 hours, then cure 7 days before the first burn so the woods settle; trim the wick to 5 mm each time.",
-  "Safety: burn on a heatproof surface away from drafts and anything flammable, never leave it unattended, and stop when 1 cm of wax remains.",
+  "1) Stick the wick dead-centre in the jar, held straight with a wick bar. 2) Melt the wax in a bain-marie to 75 C, never over direct heat. 3) Off the heat, cool to 65 C, add all 19 g fragrance and stir slowly for 2 minutes so it binds instead of pooling. 4) Pour in one slow stream at about 60 C, tap the jar gently to release bubbles, and leave it undisturbed.",
+  "Cool 24 hours, then cure 7 days so the woods settle; trim the wick to 5 mm, and on the first burn let the melt pool reach near the edges (about 2 hours) to prevent tunnelling.",
+  "Safety: burn on a heatproof surface, away from drafts and flammables, never unattended; stop at 1 cm of wax left.",
 ];
 const entry = lines.join("\n");
 
